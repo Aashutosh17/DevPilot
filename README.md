@@ -152,11 +152,11 @@ The backend handles authentication, repository operations, indexing, and AI inte
 - [x] PostgreSQL and JPA integration
 - [x] GitHub OAuth authentication
 - [x] Repository management foundation
-- [ ] Complete repository indexing pipeline
-- [ ] Integrate semantic search with pgvector
-- [ ] Implement repository-aware AI chat
-- [ ] Add indexing progress and error handling
-- [ ] End-to-end testing and deployment
+- [x] Complete repository indexing pipeline
+- [x] Integrate semantic search with pgvector
+- [x] Implement repository-aware AI chat
+- [x] Add indexing progress and error handling
+- [x] End-to-end testing and deployment
 
 ## Contributors
 
